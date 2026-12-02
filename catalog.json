@@ -5,7 +5,7 @@
   "skins": [
     { "id": "rs-car1", "name": "RS-CAR1", "file": "rs-car1-v2-1080p.mp4", "poster": "rs-car1-v2-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
     { "id": "rs-car2", "name": "RS-CAR2", "file": "rs-car2-v2-1080p.mp4", "poster": "rs-car2-v2-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
-    { "id": "rs-car3", "name": "RS-CAR3", "file": "rs-car3-1080p.mp4", "poster": "rs-car3-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
+    { "id": "rs-car3", "name": "RS-CAR3", "file": "rs-car3-1080p.mp4", "poster": "rs-car3-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars", "free": true },
     { "id": "rs-car4", "name": "RS-CAR4", "file": "rs-car4-1080p.mp4", "poster": "rs-car4-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
     { "id": "rs-car5", "name": "RS-CAR5", "file": "rs-car5-1080p.mp4", "poster": "rs-car5-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
     { "id": "rs-car6", "name": "RS-CAR6", "file": "rs-car6-1080p.mp4", "poster": "rs-car6-1080p.webp", "theme": "dark", "type": "animated", "category": "Cars" },
@@ -49,6 +49,6 @@
     { "id": "rs-chessstill", "name": "RS-CHESS", "file": "rs-chessstill.jpg", "theme": "dark", "type": "image", "category": "Misc" },
     { "id": "rs-fye-animated", "name": "RS-FYE", "file": "rs-fyelogo-1080p.mp4", "poster": "rs-fyelogo-1080p.webp", "theme": "dark", "type": "animated", "category": "Misc" },
     { "id": "rk-rain-ani", "name": "RS-RAIN", "file": "rs-rain-v2-1080p.mp4", "poster": "rs-rain-v2-1080p.webp", "theme": "dark", "type": "animated", "category": "Misc" },
-    { "id": "rs-recklesskinslogo", "name": "RS-RECKLESS LOGO", "file": "rs-rslogo-1080p.mp4", "poster": "rs-rslogo-1080p.webp", "theme": "dark", "type": "animated", "category": "Misc", "free": true }
+    { "id": "rs-recklesskinslogo", "name": "RS-RECKLESS LOGO", "file": "rs-rslogo-1080p.mp4", "poster": "rs-rslogo-1080p.webp", "theme": "dark", "type": "animated", "category": "Misc" }
   ]
 }
